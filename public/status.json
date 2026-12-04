@@ -1,33 +1,33 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-03T21:41:46Z",
-  "last_success_utc": "2026-12-03T21:41:46Z",
+  "checked_at_utc": "2026-12-04T11:08:53Z",
+  "last_success_utc": "2026-12-04T11:08:53Z",
   "published": true,
   "stale": false,
   "hold_reason": "",
   "discovered_unique": 2916,
   "tested": 327,
-  "passed": 163,
-  "playlist_count": 163,
+  "passed": 157,
+  "playlist_count": 157,
   "category_counts": {
-    "其他中文": 18,
+    "其他中文": 19,
     "卫视": 5,
     "央视": 31,
-    "海外": 97,
+    "海外": 90,
     "港澳台": 12
   },
   "published_category_counts": {
     "央视": 31,
     "卫视": 5,
     "港澳台": 12,
-    "海外": 97,
-    "其他中文": 18
+    "海外": 90,
+    "其他中文": 19
   },
   "category_status": {
     "央视": {
       "current_passed": 31,
       "playlist_count": 31,
-      "last_success_utc": "2026-12-03T21:41:46Z",
+      "last_success_utc": "2026-12-04T11:08:53Z",
       "stale": false,
       "hold_reason": "",
       "missing": false
@@ -35,7 +35,7 @@
     "卫视": {
       "current_passed": 5,
       "playlist_count": 5,
-      "last_success_utc": "2026-12-03T21:41:46Z",
+      "last_success_utc": "2026-12-04T11:08:53Z",
       "stale": false,
       "hold_reason": "",
       "missing": false
@@ -43,23 +43,23 @@
     "港澳台": {
       "current_passed": 12,
       "playlist_count": 12,
-      "last_success_utc": "2026-12-03T21:41:46Z",
+      "last_success_utc": "2026-12-04T11:08:53Z",
       "stale": false,
       "hold_reason": "",
       "missing": false
     },
     "海外": {
-      "current_passed": 97,
-      "playlist_count": 97,
-      "last_success_utc": "2026-12-03T21:41:46Z",
+      "current_passed": 90,
+      "playlist_count": 90,
+      "last_success_utc": "2026-12-04T11:08:53Z",
       "stale": false,
       "hold_reason": "",
       "missing": false
     },
     "其他中文": {
-      "current_passed": 18,
-      "playlist_count": 18,
-      "last_success_utc": "2026-12-03T21:41:46Z",
+      "current_passed": 19,
+      "playlist_count": 19,
+      "last_success_utc": "2026-12-04T11:08:53Z",
       "stale": false,
       "hold_reason": "",
       "missing": false
@@ -67,19 +67,19 @@
   },
   "missing_categories": [],
   "failure_reasons": {
-    "network_timeout": 61,
-    "http_403": 32,
-    "network_error": 6,
+    "network_timeout": 63,
+    "http_404": 15,
+    "http_403": 31,
     "http_567": 2,
     "not_supported_media": 10,
-    "http_404": 9,
+    "dns_error": 10,
     "http_500": 1,
-    "http_400": 3,
-    "encrypted_stream_skipped": 29,
-    "http_204": 1,
+    "encrypted_stream_skipped": 31,
+    "no_video_stream": 1,
+    "http_502": 2,
     "http_401": 1,
-    "http_504": 1,
-    "dns_error": 8
+    "network_error": 2,
+    "http_400": 1
   },
   "sources": [
     {
