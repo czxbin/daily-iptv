@@ -1,33 +1,33 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-18T01:36:08Z",
-  "last_success_utc": "2026-12-18T01:36:08Z",
+  "checked_at_utc": "2026-12-19T01:27:20Z",
+  "last_success_utc": "2026-12-19T01:27:20Z",
   "published": true,
   "stale": false,
   "hold_reason": "",
-  "discovered_unique": 2954,
+  "discovered_unique": 2944,
   "tested": 326,
-  "passed": 162,
-  "playlist_count": 162,
+  "passed": 146,
+  "playlist_count": 146,
   "category_counts": {
-    "其他中文": 19,
+    "其他中文": 17,
     "卫视": 4,
     "央视": 31,
-    "海外": 98,
-    "港澳台": 10
+    "海外": 83,
+    "港澳台": 11
   },
   "published_category_counts": {
     "央视": 31,
     "卫视": 4,
-    "港澳台": 10,
-    "海外": 98,
-    "其他中文": 19
+    "港澳台": 11,
+    "海外": 83,
+    "其他中文": 17
   },
   "category_status": {
     "央视": {
       "current_passed": 31,
       "playlist_count": 31,
-      "last_success_utc": "2026-12-18T01:36:08Z",
+      "last_success_utc": "2026-12-19T01:27:20Z",
       "stale": false,
       "hold_reason": "",
       "missing": false
@@ -35,31 +35,31 @@
     "卫视": {
       "current_passed": 4,
       "playlist_count": 4,
-      "last_success_utc": "2026-12-18T01:36:08Z",
+      "last_success_utc": "2026-12-19T01:27:20Z",
       "stale": false,
       "hold_reason": "",
       "missing": false
     },
     "港澳台": {
-      "current_passed": 10,
-      "playlist_count": 10,
-      "last_success_utc": "2026-12-18T01:36:08Z",
+      "current_passed": 11,
+      "playlist_count": 11,
+      "last_success_utc": "2026-12-19T01:27:20Z",
       "stale": false,
       "hold_reason": "",
       "missing": false
     },
     "海外": {
-      "current_passed": 98,
-      "playlist_count": 98,
-      "last_success_utc": "2026-12-18T01:36:08Z",
+      "current_passed": 83,
+      "playlist_count": 83,
+      "last_success_utc": "2026-12-19T01:27:20Z",
       "stale": false,
       "hold_reason": "",
       "missing": false
     },
     "其他中文": {
-      "current_passed": 19,
-      "playlist_count": 19,
-      "last_success_utc": "2026-12-18T01:36:08Z",
+      "current_passed": 17,
+      "playlist_count": 17,
+      "last_success_utc": "2026-12-19T01:27:20Z",
       "stale": false,
       "hold_reason": "",
       "missing": false
@@ -67,19 +67,20 @@
   },
   "missing_categories": [],
   "failure_reasons": {
-    "network_timeout": 61,
-    "http_403": 35,
-    "http_404": 13,
+    "network_timeout": 66,
+    "http_404": 12,
+    "network_error": 5,
+    "http_403": 36,
     "http_567": 2,
-    "not_supported_media": 8,
+    "not_supported_media": 6,
     "dns_error": 10,
-    "dns_timeout": 1,
     "http_500": 1,
-    "http_502": 1,
-    "encrypted_stream_skipped": 26,
-    "http_441": 1,
-    "network_error": 4,
-    "no_video_stream": 1
+    "encrypted_stream_skipped": 35,
+    "no_video_stream": 1,
+    "http_400": 1,
+    "http_441": 3,
+    "http_401": 1,
+    "http_504": 1
   },
   "sources": [
     {
@@ -103,7 +104,7 @@
       "url": "https://iptv-org.github.io/iptv/countries/ca.m3u",
       "region": "CA",
       "ok": true,
-      "count": 259,
+      "count": 266,
       "rights": "unknown; community-listed URLs"
     },
     {
@@ -127,7 +128,7 @@
       "url": "https://iptv-org.github.io/iptv/countries/fr.m3u",
       "region": "FR",
       "ok": true,
-      "count": 232,
+      "count": 231,
       "rights": "unknown; community-listed URLs"
     },
     {
@@ -183,7 +184,7 @@
       "url": "https://iptv-org.github.io/iptv/countries/uk.m3u",
       "region": "UK",
       "ok": true,
-      "count": 284,
+      "count": 277,
       "rights": "unknown; community-listed URLs"
     },
     {
@@ -191,7 +192,7 @@
       "url": "https://iptv-org.github.io/iptv/countries/us.m3u",
       "region": "US",
       "ok": true,
-      "count": 1538,
+      "count": 1539,
       "rights": "unknown; community-listed URLs"
     }
   ],
